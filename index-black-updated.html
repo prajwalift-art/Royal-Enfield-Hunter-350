@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111210">
+  <meta name="description" content="A design-led guide to the Royal Enfield Hunter 350: its urban roadster character, key details and custom styling ideas.">
+  <title>Hunter 350 — The Urban Roadster</title>
+  <style>
+    :root{--ink:#151613;--paper:#f1eee5;--muted:#a8a69b;--line:rgba(241,238,229,.17);--accent:#c9a56a;--panel:#1b1c1a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:absolute;top:0;left:0;right:0;z-index:5}
+    .brand{font-size:13px;letter-spacing:.19em;font-weight:800}.brand span{color:var(--accent)}.navlinks{display:flex;gap:27px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#d0cec4}
+    .navlinks a:hover,.textlink:hover{color:var(--accent)}.menu{display:none;background:none;color:var(--paper);border:1px solid var(--line);padding:8px 11px}
+    .hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;padding:130px 0 80px;background:radial-gradient(ellipse at 76% 46%,#49463b 0%,#24251f 26%,#151613 66%)}
+    .hero:after{content:"350";position:absolute;right:-2vw;bottom:-.3em;font-size:clamp(220px,39vw,570px);font-weight:900;letter-spacing:-.09em;line-height:1;color:rgba(255,255,255,.035);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;position:relative;z-index:1}
+    .eyebrow{color:var(--accent);font-size:10px;letter-spacing:.27em;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(54px,8vw,105px);line-height:.91;letter-spacing:-.075em;margin:22px 0 24px;font-weight:850}
+    h1 em{font-style:normal;color:var(--accent)}.lead{max-width:430px;color:#c4c1b6;font-size:16px}
+    .actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.btn{padding:14px 19px;border:1px solid var(--accent);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;display:inline-block;transition:.2s}
+    .btn.primary{background:var(--accent);color:#171711}.btn:hover{transform:translateY(-2px)}
+    .bike-art{width:100%;max-width:650px;justify-self:end;filter:drop-shadow(0 28px 28px #0008)}
+    .hero-note{position:absolute;bottom:35px;left:0;color:#88877e;font-size:10px;letter-spacing:.17em;text-transform:uppercase}
+    section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:45px}
+    .kicker{color:var(--accent);font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
+    h2{font-size:clamp(36px,5vw,62px);line-height:1;letter-spacing:-.06em;margin:13px 0 0}
+    .section-intro{max-width:370px;color:#aaa89e;font-size:14px}
+    .about{background:var(--paper);color:var(--ink)}.about .kicker{color:#8c6c3d}.about .section-intro{color:#68675f}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.about-copy{font-size:18px;max-width:540px}
+    .about-copy p{margin:0 0 20px}.about-copy .small{font-size:13px;color:#68675f}
+    .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#d5d0c3;border:1px solid #d5d0c3}
+    .stat{background:var(--paper);padding:25px}.stat strong{display:block;font-size:27px;letter-spacing:-.05em}.stat span{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#77756c}
+    .builds{background:#1b1c18}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .build-card{border:1px solid var(--line);background:var(--panel);padding:27px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
+    .build-card .number{font-size:11px;color:var(--accent);letter-spacing:.2em}.build-card h3{font-size:25px;letter-spacing:-.04em;margin:38px 0 9px}.build-card p{font-size:13px;color:#aaa89e;margin:0}
+    .tag{display:inline-block;border:1px solid #55564d;color:#c7c4b8;padding:6px 9px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-top:22px;width:max-content}
+    .specs{background:#111210}.spec-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+    .spec-list{border-top:1px solid var(--line)}.spec-row{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid var(--line);font-size:13px}.spec-row span:first-child{color:#aaa89e}.spec-row span:last-child{text-align:right}
+    .note{font-size:11px;color:#8e8c82;margin-top:20px;max-width:520px}
+    .gallery{background:var(--paper);color:var(--ink)}.gallery .kicker{color:#8c6c3d}.gallery .section-intro{color:#68675f}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.visual{min-height:300px;position:relative;overflow:hidden;background:linear-gradient(140deg,#3a3b38,#171816 55%,#080908)}
+    .visual:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1119,transparent 55%)}
+    .visual.large{min-height:440px;background:radial-gradient(ellipse at 50% 70%,#5a5144 0%,#292a27 34%,#090a09 76%)}
+    .visual.smallone{background:linear-gradient(135deg,#4b4943,#242522 48%,#0c0d0c)}
+    .visual.smalltwo{background:linear-gradient(135deg,#101210,#383a34 55%,#786b56)}
+    .visual-stack{display:grid;gap:14px}.visual-label{position:absolute;bottom:20px;left:22px;color:white;z-index:1;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    .gallery-caption{font-size:11px;color:#77756c;margin-top:14px}
+    .faq{background:#1b1c18}.faq-list{max-width:850px;border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line);padding:20px 0}summary{cursor:pointer;list-style:none;font-weight:650;font-size:15px;display:flex;justify-content:space-between}summary:after{content:"+";color:var(--accent);font-size:20px}details[open] summary:after{content:"−"}details p{color:#aaa89e;font-size:13px;max-width:700px;margin:14px 0 0}
+    footer{padding:35px 0;border-top:1px solid var(--line);color:#89877e;font-size:10px;letter-spacing:.08em}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .disclaimer{color:#aaa89e;font-size:11px;max-width:850px;margin-top:22px;line-height:1.7}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,600px)}.nav{height:65px}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#171814;padding:20px 22px;flex-direction:column;gap:18px}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:850px;padding-top:110px}.hero-grid{grid-template-columns:1fr;gap:15px}.bike-art{max-width:540px;margin-top:0}.hero-note{bottom:18px}.section-head{display:block}.section-intro{margin-top:20px}.about-grid,.spec-layout{grid-template-columns:1fr;gap:35px}.cards{grid-template-columns:1fr}.build-card{min-height:220px}.gallery-grid{grid-template-columns:1fr}.visual.large{min-height:300px}.visual-stack{grid-template-columns:1fr 1fr}.visual{min-height:210px}section{padding:75px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="nav wrap">
+    <a class="brand" href="#top">HUNTER <span>350</span></a>
+    <nav class="navlinks" id="navlinks"><a href="#story">The story</a><a href="#specs">Details</a><a href="#builds">Custom ideas</a><a href="#gallery">Visuals</a><a href="#faq">FAQ</a></nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation">MENU</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Royal Enfield · Urban roadster</div>
+          <h1>OWN THE<br><em>STREETS.</em></h1>
+          <p class="lead">A closer look at the Hunter 350 — compact roadster attitude, timeless design cues and room for personal expression.</p>
+          <div class="actions"><a class="btn primary" href="#story">Explore the bike</a><a class="btn" href="#builds">Custom direction</a><a class="btn" href="https://www.royalenfield.com/in/en/motorcycles/hunter-350/" target="_blank" rel="noopener">Official bike photos ↗</a></div>
+        </div>
+        <svg class="bike-art" viewBox="0 0 760 390" role="img" aria-label="Original stylised illustration of a classic roadster motorcycle">
+          <defs><linearGradient id="tank" x1="0" x2="1"><stop stop-color="#e4d8bd"/><stop offset=".55" stop-color="#b8a47d"/><stop offset="1" stop-color="#74664d"/></linearGradient><linearGradient id="metal" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#d7d4c8"/><stop offset="1" stop-color="#575a53"/></linearGradient></defs>
+          <ellipse cx="380" cy="337" rx="310" ry="18" fill="#000" opacity=".35"/>
+          <g fill="none" stroke="#151613" stroke-width="15"><circle cx="175" cy="278" r="88"/><circle cx="588" cy="278" r="88"/></g>
+          <g fill="none" stroke="#bcb9aa" stroke-width="3" opacity=".65"><circle cx="175" cy="278" r="77"/><circle cx="588" cy="278" r="77"/><path d="M175 200v156m-78-78h156m-55-55 110 110m0-110L98 333M588 200v156m-78-78h156m-55-55 110 110m0-110L511 333"/></g>
+          <g stroke="url(#metal)" stroke-width="13" stroke-linecap="round" fill="none"><path d="M175 278 300 180 405 280 588 278 500 137"/><path d="M300 180 370 278 235 278"/><path d="M500 137 588 278"/><path d="M470 132 520 126 548 151"/><path d="M280 161 310 145 359 148"/></g>
+          <path d="M278 164 Q320 111 408 128 Q449 137 463 174 L422 205 Q354 215 303 191Z" fill="url(#tank)" stroke="#24251f" stroke-width="7"/>
+          <path d="M293 145 Q333 119 397 126" stroke="#f1e7d2" stroke-width="4" fill="none" opacity=".7"/>
+          <path d="M397 121 467 116 499 128 490 143 431 145" fill="#252620" stroke="#111" stroke-width="7"/>
+          <path d="M253 159 288 154 301 165 284 177 250 175Z" fill="#292a24"/>
+          <path d="M454 172 510 170 530 183 508 196 452 192Z" fill="#252620"/>
+          <path d="M472 193 490 216 458 278" stroke="#c6c1b1" stroke-width="9" fill="none"/>
+          <path d="M300 190 350 252 404 280" stroke="#d2cbb8" stroke-width="8" fill="none"/>
+          <path d="M315 218 390 218 416 231" stroke="#171814" stroke-width="18" stroke-linecap="round" fill="none"/>
+          <path d="M325 220 390 220" stroke="#d6cdb9" stroke-width="3" fill="none"/>
+          <path d="M349 254 397 254 421 281 372 288Z" fill="#77786d" stroke="#22231f" stroke-width="5"/>
+          <path d="M360 285 342 314 400 314 416 285" fill="#a7a18f" stroke="#272822" stroke-width="6"/>
+          <path d="M493 136 516 105 555 106" stroke="#d0c8b7" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <path d="M549 103 590 103" stroke="#d0c8b7" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="175" cy="278" r="15" fill="#c6bda9"/><circle cx="588" cy="278" r="15" fill="#c6bda9"/>
+          <path d="M113 206 141 194 166 198" stroke="#d8d1c1" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <path d="M140 194 127 174" stroke="#d8d1c1" stroke-width="6" fill="none"/>
+          <path d="M610 194 638 184" stroke="#d8d1c1" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <path d="M638 184 650 167" stroke="#d8d1c1" stroke-width="6" fill="none"/>
+        </svg>
+      </div>
+      <div class="wrap hero-note">A fan-made visual guide · Not an official Royal Enfield website</div>
+    </section>
+
+    <section class="about" id="story">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">01 / The story</div><h2>Small footprint.<br>Big character.</h2></div><p class="section-intro">The Hunter brings the roadster idea into a city-friendly package, mixing a familiar silhouette with a more contemporary attitude.</p></div>
+        <div class="about-grid">
+          <div class="about-copy"><p>Its appeal is in the balance: a muscular tank, compact proportions and a clean profile that can look classic without feeling old-fashioned.</p><p class="small">This page is an independent student/fan project made for learning and presentation. It is not affiliated with or endorsed by Royal Enfield.</p></div>
+          <div class="stat-grid">
+            <div class="stat"><strong>349 cc</strong><span>Engine capacity*</span></div>
+            <div class="stat"><strong>Roadster</strong><span>Motorcycle style</span></div>
+            <div class="stat"><strong>Classic</strong><span>Design influence</span></div>
+            <div class="stat"><strong>Urban</strong><span>Design character</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="specs" id="specs">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">02 / At a glance</div><h2>Know the basics.</h2></div><p class="section-intro">A quick reference panel. Always confirm the exact specification for the model year and variant in your market.</p></div>
+        <div class="spec-layout">
+          <div><div class="eyebrow">Model overview</div><p class="section-intro">The Hunter 350 is part of Royal Enfield’s 350 platform. Equipment and colours can vary by variant and model year.</p></div>
+          <div class="spec-list">
+            <div class="spec-row"><span>Model</span><span>Royal Enfield Hunter 350</span></div>
+            <div class="spec-row"><span>Engine capacity</span><span>349 cc*</span></div>
+            <div class="spec-row"><span>Motorcycle category</span><span>Roadster</span></div>
+            <div class="spec-row"><span>Fuel / performance figures</span><span>Check current official sheet</span></div>
+            <div class="spec-row"><span>Variants & colours</span><span>Market / year dependent</span></div>
+            <p class="note">*Capacity shown as a general model reference. Specifications, features, prices and availability may change. Check the latest official Royal Enfield website or authorised dealer before relying on any figure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="builds" id="builds">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">03 / Personal expression</div><h2>Three clean directions.</h2></div><p class="section-intro">Concept directions for visual inspiration — not installation instructions. Any real modification needs professional compatibility and safety checks.</p></div>
+        <div class="cards">
+          <article class="build-card"><div><div class="number">CONCEPT 01</div><h3>Minimal Cafe</h3><p>Flat bench-seat silhouette, restrained colour and uncluttered bodywork.</p></div><span class="tag">Clean · Timeless</span></article>
+          <article class="build-card"><div><div class="number">CONCEPT 02</div><h3>GT Inspired</h3><p>A sportier visual language with a low-profile cockpit and classic road-racer cues.</p></div><span class="tag">Sporty · Classic</span></article>
+          <article class="build-card"><div><div class="number">CONCEPT 03</div><h3>Ivory Edition</h3><p>Warm cream paint, dark details and subtle metallic accents for a quiet premium look.</p></div><span class="tag">Ivory · Understated</span></article>
+        </div>
+        <p class="note">Important: Handlebar, mirror, seat, lighting, frame and foot-control changes can affect control, visibility, comfort, warranty and legal compliance. Have any proposed changes assessed by a qualified motorcycle professional and check applicable local rules. Never compromise required lighting, mirrors or braking components.</p>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">04 / Visual language</div><h2>Form over fuss.</h2></div><p class="section-intro">A simple moodboard built with original abstract graphics — no stock photos or copied brand artwork.</p></div>
+        <div class="gallery-grid">
+          <div class="visual large"><span class="visual-label">01 — Warm metal / dark frame</span></div>
+          <div class="visual-stack"><div class="visual smallone"><span class="visual-label">02 — Cream palette</span></div><div class="visual smalltwo"><span class="visual-label">03 — Heritage green</span></div></div>
+        </div>
+        <p class="gallery-caption">Concept colours are illustrative only. For real Hunter 350 photographs and current colourways, visit the <a class="textlink" href="https://www.royalenfield.com/in/en/motorcycles/hunter-350/" target="_blank" rel="noopener">official Royal Enfield gallery ↗</a>.</p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">05 / Good to know</div><h2>Quick answers.</h2></div><p class="section-intro">A few notes to keep the research clear and responsible.</p></div>
+        <div class="faq-list">
+          <details><summary>Is this an official Royal Enfield website?</summary><p>No. This is an independent fan/student showcase created for learning and presentation. All trademarks belong to their respective owners.</p></details>
+          <details><summary>Are the custom builds actual products?</summary><p>No. They are broad styling concepts. Parts, fitment and road legality have not been verified. Check compatibility with a qualified professional before considering any modification.</p></details>
+          <details><summary>Where should I verify specifications?</summary><p>Use the official Royal Enfield Hunter 350 product page, current brochure and an authorised dealer for your region and model year.</p></details>
+          <details><summary>Can I use this for a college presentation?</summary><p>Yes. You can present it as an independent research and web-design project. Add your own name, research notes and verified sources before submitting it.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><div class="footer-row"><span>HUNTER 350 — THE URBAN ROADSTER</span><span>INDEPENDENT STUDENT PROJECT · 2026</span></div><p class="disclaimer" style="color:#c9a56a;font-size:12px;letter-spacing:.12em;font-weight:800">CREATED BY PRAJWAL KUMBHAR</p><p class="disclaimer">Royal Enfield and Hunter are trademarks of their respective owner. This website is not sponsored by, affiliated with, or endorsed by Royal Enfield. Information is introductory and should be independently verified against current official sources.</p></div></footer>
+  <script>
+    const menu = document.getElementById('menu');
+    const nav = document.getElementById('navlinks');
+    menu.addEventListener('click', () => nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+  </script>
+</body>
+</html>
